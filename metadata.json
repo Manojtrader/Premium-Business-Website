@@ -1,0 +1,6 @@
+{
+  "name": "Atelier V — Multi-Industry Web Design Portfolio",
+  "description": "Five bespoke, production-grade business website demonstrations spanning luxury jewellery, architectural real estate, fine dining, athletic performance, and corporate advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
